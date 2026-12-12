@@ -3,7 +3,7 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Imtihan Ahmed | ML Engineer</title>
+    <title>Imtihan Ahmed | ML Research Engineer at Netflix</title>
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
@@ -12,26 +12,27 @@
     />
     <link rel="stylesheet" href="styles.css" />
   </head>
-  <body>
+  <body id="top">
     <div class="bg-orb orb-1" aria-hidden="true"></div>
     <div class="bg-orb orb-2" aria-hidden="true"></div>
 
     <header class="hero container">
       <nav class="topbar">
-        <h1 class="logo">Imtihan Ahmed</h1>
+        <a class="logo" href="#experience">Experience</a>
+        <a class="logo" href="#work">Selected work</a>
         <button id="themeToggle" aria-label="Toggle color theme">☀️ Light</button>
       </nav>
 
       <section class="hero-content">
-        <img id="profileImage" class="profile-image" src="" alt="Imtihan Ahmed profile picture" />
+        <img id="profileImage" class="profile-image" src="assets/profile-photo.jpg" alt="Imtihan Ahmed profile picture" />
         <div>
-          <p class="eyebrow">Senior Machine Learning Engineer</p>
-          <h2 id="name"></h2>
+          <p class="eyebrow">Netflix · New York City</p>
+          <h1>Imtihan Ahmed</h1>
           <p id="headline" class="headline"></p>
           <p id="summary"></p>
           <div class="cta-row">
-            <a id="githubLink" class="btn primary" href="#" target="_blank" rel="noreferrer">GitHub</a>
-            <a id="linkedinLink" class="btn" href="#" target="_blank" rel="noreferrer">LinkedIn</a>
+            <a id="githubLink" class="btn primary" href="https://github.com/imtihan" target="_blank" rel="noreferrer">GitHub</a>
+            <a id="linkedinLink" class="btn" href="https://www.linkedin.com/in/imtihan-ahmed/" target="_blank" rel="noreferrer">LinkedIn</a>
           </div>
         </div>
       </section>
@@ -39,24 +40,22 @@
 
     <main class="container main-stack">
       <section class="section about">
-        <h3>What I Build</h3>
+        <h3>Selected results</h3>
         <div id="focusGrid" class="cards"></div>
       </section>
 
-      <section class="section experience">
-        <h3>Work Experience</h3>
+      <section id="experience" class="section experience">
+        <h3>Experience</h3>
         <div id="timeline" class="timeline"></div>
       </section>
 
-      <section class="section projects">
-        <h3>Publications & Projects</h3>
+      <section id="work" class="section projects">
+        <h3>Publications & teaching</h3>
         <div id="projects" class="cards"></div>
       </section>
 
       <section class="section skills">
-        <h3>Skills in Context</h3>
-        <div id="skillsSummary" class="cards"></div>
-        <h4 class="subheading">Languages & Tools</h4>
+        <h3>Languages & tools</h3>
         <div id="techIcons" class="icon-grid"></div>
       </section>
 
@@ -66,7 +65,7 @@
       </section>
     </main>
     <footer class="container footer">
-      <p>Built as a modern, vertically-scannable profile with resume-based content.</p>
+      <a href="#top">Back to top ↑</a>
     </footer>
 
     <script src="script.js"></script>
