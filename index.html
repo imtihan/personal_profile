@@ -3,7 +3,7 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <meta name="description" content="Imtihan Ahmed leads retrieval evaluation at Netflix. Selected work in foundation models, predictive modeling, LLM post-training and distributed ML systems." />
+    <meta name="description" content="Imtihan Ahmed leads retrieval evaluation at Netflix. Selected work in foundation models, large-scale recommendations, LLM post-training and distributed ML systems." />
     <title>Imtihan Ahmed | ML Research Engineer at Netflix</title>
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
@@ -15,6 +15,10 @@
     <style>
       #focusGrid .card:first-child h3 { font-size:clamp(1.45rem, 2.5vw, 2.1rem); letter-spacing:-.04em }
       @media(max-width:800px) { #focusGrid .card:first-child h3 { font-size:1.13rem } }
+    #question small { display:block; color:var(--blue); margin-bottom:12px }
+    .comparison { grid-column:1/-1; display:grid; grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr)); gap:24px }
+      .comparison h3 { grid-column:1/-1 }
+      #question .comparison p { margin:0 }
     </style>
   </head>
   <body id="top">
@@ -34,7 +38,7 @@
           <h1>Imtihan Ahmed</h1>
           <p id="headline" class="headline"></p>
           <p id="summary"></p>
-          <p class="history">My earlier research spans language model distillation at Pinterest, LLM evaluation at Mozilla.ai and predictive modeling at Meta.</p>
+          <p class="history">My earlier research spans language model distillation at Pinterest, LLM evaluation at Mozilla.ai and large-scale recommendations at Meta.</p>
           <div class="cta-row">
             <a id="githubLink" class="btn primary" href="https://github.com/imtihan" target="_blank" rel="noreferrer">GitHub ↗</a>
             <a id="linkedinLink" class="btn" href="https://www.linkedin.com/in/imtihan-ahmed/" target="_blank" rel="noreferrer">LinkedIn ↗</a>
@@ -50,8 +54,8 @@
       </section>
 
       <section id="research">
-        <h2>Research questions</h2>
-        <div id="topics" role="group" aria-label="Research focus"></div>
+        <h2>Selected research</h2>
+        <div id="topics" role="group" aria-label="Select a research project"></div>
         <article id="question" aria-live="polite"></article>
       </section>
       <section id="experience" class="section experience">
@@ -83,6 +87,6 @@
       <span>Imtihan Ahmed</span><a href="#top">Back to top ↑</a>
     </footer>
 
-    <script src="script.js?v=17"></script>
+    <script src="script.js?v=18"></script>
   </body>
 </html>
