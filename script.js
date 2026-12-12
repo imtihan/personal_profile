@@ -1,6 +1,6 @@
 const profileData = {
   "headline": "ML Research Engineer at Netflix",
-  "summary": "I train and evaluate foundational machine learning models. At Netflix, I lead research on how well our models select titles for each viewer and whether improvements in offline tests translate into better recommendations.",
+  "summary": "I train and evaluate foundation models for large-scale recommender systems. At Netflix, I lead evaluation research for transformer-based retrieval models. I use online A/B tests to identify which offline metrics best predict gains in recommendation quality.",
   "focusAreas": [
     {
       "title": "95%",
