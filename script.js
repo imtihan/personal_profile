@@ -1,21 +1,21 @@
 const profileData = {
   "headline": "ML Research Engineer at Netflix",
-  "summary": "My work at Netflix explores how to evaluate foundational ML models for retrieval. A central question is which offline metrics best predict improvements in recommendation quality. That question guides the evaluation strategy I lead across research and engineering teams.",
+  "summary": "My work at Netflix explores how to evaluate foundational ML models for retrieval and ranking. I lead cross-team evaluation strategy, defining the benchmarks, metrics and release criteria that guide model selection.",
   "focusAreas": [
     {
       "company": "Netflix",
       "title": "Benchmarks",
-      "description": "Established the offline retrieval metrics used to select models and assess production readiness."
+      "description": "Established offline retrieval metrics to guide model selection and production readiness."
     },
     {
       "company": "Pinterest",
       "title": "100×",
-      "description": "validation capacity by combining automated LLM scoring with human review."
+      "description": "validation capacity by adding LLM-based scoring to human review."
     },
     {
       "company": "Meta",
       "title": "+2.5%",
-      "description": "engagement in an online A/B test after introducing new candidate sources and updating the ranking model."
+      "description": "app engagement in online A/B testing after introducing new candidate sources and updating recommendation models."
     }
   ],
   "experience": [
@@ -29,10 +29,10 @@ const profileData = {
         "Approximate nearest neighbors"
       ],
       "highlights": [
-        "I set the technical roadmap for retrieval evaluation and work with research and engineering teams to decide which model changes are ready for production.",
-
-        "I developed a greedy search algorithm to combine retrieval models under a fixed candidate budget. We preserved downstream ranking quality while reducing the number of titles scored and the GPU capacity required.",
-        "I run training data ablations and study how closely offline metrics track online outcomes. These results guide model selection and the next round of experiments."
+        "Lead retrieval evaluation across research and engineering teams, setting the technical roadmap and defining benchmark datasets, model selection criteria and production readiness standards.",
+        "Run controlled ablations on training data composition, interaction filtering and sampling. Study how offline metrics correlate with online results to identify reliable signals for model development.",
+        "Combined greedy search, approximate nearest neighbor retrieval and slice-level analysis to optimize model combinations under a fixed budget. The resulting retrieval layer preserved ranking quality while reducing the candidate set and GPU requirements.",
+        "Developing research agents that use evaluation results to diagnose training gaps and launch experiments within a fixed budget."
       ],
       "focus": "Retrieval evaluation and model selection"
     },
@@ -46,10 +46,11 @@ const profileData = {
       "company": "Pinterest",
       "period": "Aug 2024 – Jun 2026",
       "highlights": [
-        "I owned the technical direction of product extraction, leading the transition from XGBoost classifiers to compact language models across languages.",
-        "I designed teacher-supervised datasets and fine-tuned Qwen models for structured extraction. We doubled the share of products with complete metadata while reducing token use by 95%.",
-        "I built distributed inference pipelines with Ray and introduced LLM-based validation for extracted product attributes. Automated scoring let us evaluate far more samples while keeping human reviewers in the loop, increasing validation capacity 100×.",
-        "I wrote technical roadmaps, reviewed modeling proposals, mentored engineers and onboarded senior hires."
+        "Led the transition from XGBoost classifiers to compact language models for multilingual product information extraction.",
+        "Built teacher-supervised datasets and instruction-tuned Qwen models with fewer than a billion parameters using QLoRA and knowledge distillation. The multilingual pipeline reduced token use by 95% and doubled catalog coverage for complete metadata.",
+        "Introduced LLM-based automated review alongside human reviewers, increasing validation capacity 100×.",
+        "Designed distributed inference pipelines with Ray that achieved over 90% extraction accuracy and reduced compute costs by 60%.",
+        "Set technical roadmaps, reviewed modeling approaches, mentored engineers and onboarded senior engineers."
       ],
       "focus": "Multilingual extraction and model distillation"
     },
@@ -63,9 +64,10 @@ const profileData = {
       "company": "Mozilla.ai",
       "period": "Aug 2023 – Aug 2024",
       "highlights": [
-        "I compared model architectures, parameter counts and post-training methods for research assistants.",
-        "I designed rubrics for evaluating retrieval-augmented generation and measured agreement between human and model ratings using Cohen’s and Fleiss’ kappa.",
-        "I integrated evaluation and inference into the ML platform using Transformers, Ragas and vLLM."
+        "Compared language model architectures, model sizes, training strategies and quantization methods for research assistants.",
+        "Fine-tuned models across the GPT, Llama and Mistral families using supervised fine-tuning, LoRA and QLoRA.",
+        "Designed scoring rubrics for retrieval-augmented generation and measured agreement between LLM judges and human evaluators using Cohen’s and Fleiss’ kappa.",
+        "Integrated automated evaluation and inference into ML platforms using Transformers, Ragas, vLLM and LangChain."
       ],
       "focus": "LLM post-training and statistical evaluation"
     },
@@ -79,23 +81,24 @@ const profileData = {
       "company": "Meta",
       "period": "May 2022 – Jul 2023",
       "highlights": [
-        "I trained multi-task neural networks to predict several engagement outcomes from billions of user interactions.",
-        "I investigated label quality, normalized features and adjusted affinity signals to reduce popularity bias.",
-        "I introduced new sources of creator candidates using direct connections between users and shared interests in topics. Combined with updates to the multi-task ranking model, these changes lifted engagement by 2.5% in an online A/B test."
+        "Developed multi-task neural networks that jointly predicted multiple engagement outcomes for creator recommendations.",
+        "Built new candidate sources from billions of interactions, comparing user–user graphs with user–topic–user graphs to capture shared interests.",
+        "Investigated training label quality, feature normalization and popularity bias. Grouped affinity scores into buckets to reduce the influence of creator popularity.",
+        "New candidate sources and recommendation model updates contributed to a 2.5% increase in app engagement in online A/B testing."
       ],
       "focus": "Graph-based prediction and online experiments"
     },
     {
       "tags": [
         "Presto",
-        "SQL"
+        "Data pipelines"
       ],
       "role": "Software Engineer",
       "company": "Wish",
       "period": "Jan 2022 – May 2022",
       "highlights": [
-        "I migrated analytics pipelines from Treasure Data to Presto, reducing query times and costs.",
-        "I implemented merchant policy and compliance features for regional markets."
+        "Migrated analytics pipelines from Treasure Data to Presto, reducing query times and costs.",
+        "Implemented merchant policy and compliance features for regional markets."
       ],
       "focus": "Data infrastructure"
     },
@@ -110,10 +113,10 @@ const profileData = {
       "company": "University of Toronto",
       "period": "Jan 2020 – Dec 2021",
       "highlights": [
-        "I built and evaluated a conversational assistant for people considering quitting smoking.",
-        "I fine-tuned GPT-2 and T5 to generate responses and trained BERT to classify counseling techniques with 80% accuracy.",
-        "I designed the study, recruited participants, deployed the assistant on AWS and analyzed responses.",
-        "I taught graduate courses in programming, machine learning and project management."
+        "Built and evaluated a conversational assistant for people considering quitting smoking.",
+        "Fine-tuned GPT-2 and T5 to generate responses and trained BERT to classify counseling techniques with 80% accuracy.",
+        "Designed the study, recruited participants, deployed the assistant on AWS and analyzed responses.",
+        "Taught graduate courses in programming, machine learning and project management."
       ],
       "focus": "Language modeling and human evaluation"
     },
@@ -126,8 +129,8 @@ const profileData = {
       "company": "IBM",
       "period": "Mar 2019 – Jan 2020",
       "highlights": [
-        "I built sentiment analysis pipelines for internal communications and instrumented a marketplace to measure engagement.",
-        "I developed a street-level flood detection system to support emergency response teams."
+        "Built sentiment analysis pipelines for internal communications and instrumented a marketplace to measure engagement.",
+        "Developed a street-level flood detection system to support emergency response teams."
       ],
       "focus": "Applied machine learning"
     },
@@ -140,8 +143,8 @@ const profileData = {
       "company": "Cisco Systems",
       "period": "May 2018 – Dec 2018",
       "highlights": [
-        "I built dashboards to measure throughput and diagnose performance bottlenecks in production data systems.",
-        "I developed a query generator so engineers could simulate workloads and test infrastructure changes."
+        "Built dashboards to measure throughput and diagnose performance bottlenecks in production data systems.",
+        "Developed a query generator so engineers could simulate workloads and test infrastructure changes."
       ],
       "focus": "Performance measurement and simulation"
     },
@@ -153,7 +156,7 @@ const profileData = {
         "Programming education"
       ],
       "highlights": [
-        "I designed programming assignments for more than 100 students.",
+        "Designed programming assignments for more than 100 students.",
         "Automated grading cut grading time in half."
       ],
       "focus": "Programming education"
@@ -193,22 +196,22 @@ const profileData = {
     [
       "Model evaluation",
       "Which offline metrics predict online gains?",
-      "At Netflix, I compare offline retrieval metrics with online A/B test results. I run controlled ablations on training data, sampling and interaction filters, then examine results by audience segment to find regressions that averages can hide."
+      "At Netflix, controlled ablations isolate the effects of training data composition, interaction filters and sampling. Comparing offline and online results helps identify which signals should guide model development."
     ],
     [
       "LLM post-training",
       "How much can a smaller model learn from a larger one?",
-      "At Pinterest, I used teacher-generated labels, instruction tuning and QLoRA to train Qwen models with fewer than a billion parameters. The resulting pipeline achieved over 90% extraction accuracy and reduced compute costs by 60%."
+      "At Pinterest, larger models supplied supervision for Qwen models with fewer than a billion parameters. Instruction tuning, QLoRA and knowledge distillation helped compact models extract product attributes across languages."
     ],
     [
       "Predictive modeling",
       "How do we separate user interest from popularity?",
-      "At Meta, I compared direct user connections with connections through shared topics. I grouped affinity scores into buckets to reduce popularity bias and tested the resulting creator recommendations in an online experiment."
+      "At Meta, user–user and user–topic–user graphs captured different patterns of shared interest. Grouping affinity scores into buckets helped reduce popularity bias in creator recommendations."
     ],
     [
       "Research agents",
       "Can a model evaluation guide the next experiment?",
-      "I’m developing research agents that analyze evaluation results, identify gaps in training data and launch targeted experiments within a fixed compute budget."
+      "My current work explores how research agents can diagnose training gaps from evaluation results and launch follow-up experiments within a fixed budget."
     ]
   ]
 };
