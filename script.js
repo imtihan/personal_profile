@@ -1,18 +1,21 @@
 const profileData = {
   "headline": "ML Research Engineer at Netflix",
-  "summary": "I lead evaluation for the models that choose which titles Netflix considers for each viewer. I study when better offline scores translate into better recommendations, and how much ranking work we can save without sacrificing quality.",
+  "summary": "I train and evaluate foundation models. At Netflix, I lead research on how well our models select titles for each viewer and whether improvements in offline tests translate into better recommendations.",
   "focusAreas": [
     {
-      "title": "Under an hour",
-      "description": "At Netflix, my evaluation tools benchmark all production retrieval models across millions of users."
+      "title": "95%",
+      "description": "fewer tokens for product extraction",
+      "company": "Pinterest"
     },
     {
-      "title": "2× coverage",
-      "description": "At Pinterest, we doubled the share of catalog items with complete metadata while using 95% fewer tokens."
+      "title": "100×",
+      "description": "the validation capacity with automated scoring and human review",
+      "company": "Pinterest"
     },
     {
-      "title": "2.5% lift",
-      "description": "At Meta, graph-based recommendations increased engagement in an online A/B test."
+      "title": "2.5%",
+      "description": "higher engagement in an online A/B test",
+      "company": "Meta"
     }
   ],
   "experience": [
@@ -27,13 +30,12 @@ const profileData = {
       ],
       "highlights": [
         "I define benchmarks and release criteria for retrieval models across research and engineering teams.",
-        "I built distributed tools to compare checkpoints, replay ranking experiments and flag regressions.",
-        "I test how filtering and sampling training data affect recommendations and which combinations of retrieval models preserve ranking quality within a fixed budget.",
+        "I built distributed GPU evaluation tools that benchmark production retrieval models across millions of users. I compare training runs and flag regressions before release.",
+        "I use greedy search and approximate nearest neighbors to combine retrieval models under a fixed compute budget. I check quality across audience segments to find gaps that aggregate scores can hide.",
         "I’m developing research agents that use evaluation results to choose the next experiment."
       ]
     },
     {
-      "logo": "assets/logos/companies/pinterest.svg",
       "tags": [
         "Qwen",
         "QLoRA",
@@ -45,11 +47,11 @@ const profileData = {
       "highlights": [
         "I led the shift from XGBoost classifiers to compact language models that extract product attributes from multilingual web pages.",
         "I used instruction tuning and knowledge distillation to train models with fewer than a billion parameters.",
-        "Our distributed inference pipeline exceeded 90% extraction accuracy and cut compute costs by 60%. I also developed datasets and evaluations for our KDD paper."
+        "Our distributed inference pipeline exceeded 90% extraction accuracy and cut compute costs by 60%. I also developed datasets and evaluations for our KDD paper.",
+        "I built automated scoring tools to support human reviewers, doubled complete metadata coverage with our multilingual pipeline, and mentored engineers across teams."
       ]
     },
     {
-      "logo": "assets/logos/companies/mozilla.svg",
       "tags": [
         "LoRA",
         "QLoRA",
@@ -60,11 +62,11 @@ const profileData = {
       "period": "Aug 2023 – Aug 2024",
       "highlights": [
         "I compared model sizes and fine-tuning methods for research assistants.",
-        "I designed scoring rubrics for generated answers and measured how closely model ratings agreed with human reviewers using Cohen’s and Fleiss’ kappa."
+        "I designed scoring rubrics for generated answers and measured how closely model ratings agreed with human reviewers using Cohen’s and Fleiss’ kappa.",
+        "I tested supervised fine-tuning and quantization across GPT, Llama and Mistral models and integrated Ragas, Transformers and vLLM into evaluation workflows."
       ]
     },
     {
-      "logo": "assets/logos/companies/meta.svg",
       "tags": [
         "Multi-task learning",
         "Graph retrieval"
@@ -74,11 +76,11 @@ const profileData = {
       "period": "May 2022 – Jul 2023",
       "highlights": [
         "I built models that predict several types of engagement and adjusted training labels to reduce popularity bias.",
-        "I used shared interests to connect people through topics and generate creator recommendations from billions of interactions."
+        "I used shared interests to connect people through topics and generate creator recommendations from billions of interactions.",
+        "I improved offline performance by 40% through label and feature changes. Grouping affinity scores into buckets reduced popularity bias in creator recommendations."
       ]
     },
     {
-      "logo": "assets/logos/companies/wish.svg",
       "tags": [
         "Presto query optimization",
         "Treasure Data to Presto migration",
@@ -93,7 +95,6 @@ const profileData = {
       ]
     },
     {
-      "logo": "assets/logos/companies/utoronto.svg",
       "tags": [
         "GPT-2",
         "T5",
@@ -106,11 +107,11 @@ const profileData = {
       "highlights": [
         "I built and evaluated a conversational assistant for people considering quitting smoking.",
         "I fine-tuned GPT-2 and T5 to generate responses and trained BERT to classify counseling techniques with 80% accuracy.",
-        "I designed the study, recruited participants, deployed the assistant on AWS and analyzed responses."
+        "I designed the study, recruited participants, deployed the assistant on AWS and analyzed responses.",
+        "I taught graduate courses in programming, machine learning and project management."
       ]
     },
     {
-      "logo": "assets/logos/companies/ibm.svg",
       "tags": [
         "Sentiment analysis NLP pipelines",
         "Watson ML model lifecycle",
@@ -125,7 +126,6 @@ const profileData = {
       ]
     },
     {
-      "logo": "assets/logos/companies/cisco.svg",
       "tags": [
         "Backend performance instrumentation",
         "Traffic workload simulation",
@@ -137,6 +137,18 @@ const profileData = {
       "highlights": [
         "Built backend instrumentation and throughput dashboards that made it easier to diagnose performance bottlenecks in production systems.",
         "Built workload simulation tooling that generated realistic query traffic patterns and sped up backend feature validation."
+      ]
+    },
+    {
+      "company": "University of Alberta",
+      "role": "Research Assistant",
+      "period": "Sep – Dec 2017",
+      "tags": [
+        "Programming education"
+      ],
+      "highlights": [
+        "I designed programming assignments for more than 100 students.",
+        "Automated grading cut grading time in half."
       ]
     }
   ],
@@ -154,87 +166,38 @@ const profileData = {
       "linkLabel": "View course"
     },
     {
-      "title": "Motivational interviewing for smoking cessation (2023)",
+      "title": "A Motivational Interviewing Chatbot With Generative Reflections for Increasing Readiness to Quit Smoking: Iterative Development Study (2023)",
       "description": "JMIR Mental Health · We studied how a chatbot could reflect a person’s own words back to them as they considered quitting.",
       "link": "https://doi.org/10.2196/49132",
       "linkLabel": "Read study"
     }
   ],
-  "techStack": [
-    {
-      "name": "Python",
-      "icon": "assets/logos/tech/python.svg"
-    },
-    {
-      "name": "Java",
-      "icon": "assets/logos/tech/java.svg"
-    },
-    {
-      "name": "C++",
-      "icon": "assets/logos/tech/cplusplus.svg"
-    },
-    {
-      "name": "SQL",
-      "icon": "assets/logos/tech/sql.svg"
-    },
-    {
-      "name": "PyTorch",
-      "icon": "assets/logos/tech/pytorch.svg"
-    },
-    {
-      "name": "TensorFlow",
-      "icon": "assets/logos/tech/tensorflow.svg"
-    },
-    {
-      "name": "JAX",
-      "icon": "assets/logos/tech/jax.svg"
-    },
-    {
-      "name": "scikit-learn",
-      "icon": "assets/logos/tech/scikitlearn.svg"
-    },
-    {
-      "name": "Transformers",
-      "icon": "assets/logos/tech/transformers.svg"
-    },
-    {
-      "name": "XGBoost",
-      "icon": "assets/logos/tech/xgboost.png"
-    },
-    {
-      "name": "Ray",
-      "icon": "assets/logos/tech/ray.svg"
-    },
-    {
-      "name": "Kubernetes",
-      "icon": "assets/logos/tech/kubernetes.svg"
-    },
-    {
-      "name": "Spark",
-      "icon": "assets/logos/tech/spark.svg"
-    },
-    {
-      "name": "Airflow",
-      "icon": "assets/logos/tech/airflow.svg"
-    },
-    {
-      "name": "LangChain",
-      "icon": "assets/logos/tech/langchain.svg"
-    },
-    {
-      "name": "Kafka",
-      "icon": "assets/logos/tech/kafka.svg"
-    }
-  ],
   "education": [
     {
       "title": "University of Toronto",
-      "description": "Master of Applied Sciences (M.A.Sc), Electrical & Computer Engineering"
+      "description": "Master of Science in Computer Engineering"
     },
     {
       "title": "University of Alberta",
-      "description": "Bachelor of Science (B.Sc), Specialization in Computer Science and Mathematics"
+      "description": "Bachelor of Science in Mathematics and Computer Science"
     }
+  ],
+  "topics": [
+    [
+      "Evaluation",
+      "Which offline scores predict a better experience for viewers?",
+      "I vary the training data, filtering rules and sampling strategy in controlled experiments. I compare offline results with online tests to decide which metrics should guide model releases."
+    ],
+    [
+      "Post-training",
+      "How small can a useful language model be?",
+      "At Pinterest, I used larger models to teach compact Qwen models to extract product details across languages. At Mozilla.ai, I checked whether automated judges agreed with human reviewers."
+    ],
+    [
+      "Research agents",
+      "Can an evaluation guide the next experiment?",
+      "I’m developing agents that identify where a model falls short, propose a change to its training data and launch a follow-up experiment within a fixed compute budget."
+    ]
   ]
 };
 
@@ -244,7 +207,6 @@ const el = {
   focusGrid: document.getElementById('focusGrid'),
   timeline: document.getElementById('timeline'),
   projects: document.getElementById('projects'),
-  techIcons: document.getElementById('techIcons'),
   education: document.getElementById('education'),
   themeToggle: document.getElementById('themeToggle'),
 };
@@ -266,7 +228,7 @@ function renderTimeline() {
       return `
         <details class="timeline-item interactive-box" ${item.company === 'Netflix' ? 'open' : ''}>
           <summary>
-            ${item.logo ? `<img class="company-logo" src="${item.logo}" alt="" loading="lazy">` : ''}
+
             <strong>${item.company}</strong> · ${item.role}
             <small>${item.period}</small>
             <span class="lead">${lead}</span>
@@ -285,27 +247,28 @@ function renderCards(container, items) {
       const link = item.link
         ? `<a class="card-link" href="${item.link}" target="_blank" rel="noreferrer">${item.linkLabel || 'Open'}</a>`
         : '';
-      return `<article class="card interactive-box"><h4>${item.title}</h4><p>${item.description}</p>${link}</article>`;
+      return `<article class="card interactive-box">${item.company ? `<small>${item.company}</small>` : ""}<h3>${item.title}</h3><p>${item.description}</p>${link}</article>`;
     })
     .join('');
 }
 
-function renderTechIcons() {
-  el.techIcons.innerHTML = profileData.techStack
-    .map(
-      (tech) => `
-      <article class="tech-item interactive-box">
-        <img src="${tech.icon}" alt="${tech.name} logo" loading="lazy" />
-        <span>${tech.name}</span>
-      </article>
-    `
-    )
-    .join('');
+function renderResearch() {
+  const group = document.getElementById('topics');
+  const panel = document.getElementById('question');
+  profileData.topics.forEach(([name, title, description], index) => {
+    const button = document.createElement('button');
+    button.textContent = name;
+    button.onclick = () => {
+      for (const option of group.children) option.setAttribute('aria-pressed', String(option === button));
+      panel.innerHTML = `<h3>${title}</h3><p>${description}</p>`;
+    };
+    group.append(button);
+    if (!index) button.click();
+  });
 }
 
-
 function updateThemeButtonText() {
-  el.themeToggle.textContent = document.body.classList.contains('dark') ? '☀️ Light' : '🌙 Dark';
+  el.themeToggle.textContent = document.body.classList.contains('dark') ? 'Light' : 'Dark';
 }
 
 function initTheme() {
@@ -329,7 +292,7 @@ renderTopSection();
 renderCards(el.focusGrid, profileData.focusAreas);
 renderTimeline();
 renderCards(el.projects, profileData.projects);
-renderTechIcons();
+renderResearch();
 renderCards(el.education, profileData.education);
 initTheme();
 
