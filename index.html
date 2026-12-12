@@ -31,7 +31,7 @@
   ]
 }</script>
   <script src="script.js?v=21"></script>
-  <link rel="stylesheet" href="styles.css?v=21">
+  <link rel="stylesheet" href="styles.css?v=22">
 </head>
 <body id="top">
 <a href="#main" class="skip">Skip to content</a>
@@ -89,34 +89,19 @@
     <h2>Selected research</h2>
     <div class="studies">
       <article>
-        <p class="label">Netflix</p>
-        <h3>Evaluating retrieval models against online outcomes</h3>
-        <p>I compare offline benchmarks with online results to identify which gains translate into better recommendations. Controlled ablations isolate how training data composition, interaction filtering and sampling affect retrieval quality.</p>
+        <p class="label">Netflix · Mozilla.ai</p>
+        <h3>Model evaluation and benchmarking</h3>
+        <p>I study which offline metrics predict online gains at Netflix. At Mozilla.ai, I used Cohen’s and Fleiss’ kappa to measure agreement between human reviewers and model judges.</p>
       </article>
       <article>
         <p class="label">Netflix · Meta</p>
-        <h3>Representation learning for large-scale recommendations</h3>
-        <p>At Netflix, I evaluate how transformer models represent user behavior and items for retrieval. At Meta, I compared graphs linking users directly with graphs connecting them through shared interests to generate creator recommendations.</p>
+        <h3>Representation learning for recommendations</h3>
+        <p>My work spans transformer representations of users and items at Netflix and graph-based retrieval at Meta, where I compared direct connections with shared interests for creator recommendations.</p>
       </article>
       <article>
-        <p class="label">Netflix</p>
-        <h3>Optimizing retrieval under a fixed candidate budget</h3>
-        <p>Each retrieval model competes for a share of the same budget. I used greedy search to compare combinations, then checked performance across user segments. The selected combinations preserved downstream ranking quality with fewer candidates.</p>
-      </article>
-      <article>
-        <p class="label">Pinterest</p>
-        <h3>Distilling language models for efficient extraction</h3>
-        <p>To replace XGBoost classifiers for multilingual product extraction, I used larger models to label training examples. I then instruction-tuned Qwen models with fewer than a billion parameters using QLoRA. This work followed the earlier <a href="#kdd">published extraction system</a>.</p>
-      </article>
-      <article>
-        <p class="label">Mozilla.ai</p>
-        <h3>Measuring agreement between human and model evaluators</h3>
-        <p>I designed rubrics for research assistant responses and measured agreement between human reviewers and language model judges using Cohen’s and Fleiss’ kappa.</p>
-      </article>
-      <article>
-        <p class="label">Netflix · Ongoing research</p>
-        <h3>Evaluation-driven research agents</h3>
-        <p>My current work explores how agents can diagnose training gaps from evaluation results and prioritize follow-up experiments within a fixed compute budget.</p>
+        <p class="label">Netflix · Pinterest</p>
+        <h3>Model optimization under compute constraints</h3>
+        <p>At Netflix, I used greedy search to combine retrieval models under a fixed candidate budget. At Pinterest, I used knowledge distillation to train compact models for multilingual product extraction.</p>
       </article>
     </div>
   </section>
