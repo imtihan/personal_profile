@@ -75,7 +75,7 @@ body {
 .interactive-box { background: var(--interactive-bg); }
 .interactive-box:hover { background: var(--interactive-hover-bg); }
 
-.reveal { opacity: 0.3; transform: translateY(22px) scale(0.985); transition: opacity 620ms ease, transform 620ms cubic-bezier(.34,1.56,.64,1); }
+
 .reveal.is-visible { opacity: 1; transform: translateY(0) scale(1); }
 
 @media (prefers-reduced-motion: reduce) {
@@ -120,7 +120,7 @@ body {
 }
 
 .eyebrow { margin: 0; color: var(--primary); text-transform: uppercase; letter-spacing: 0.05em; font-size: 0.78rem; font-weight: 700; }
-h2 { margin: 0.24rem 0; font-size: clamp(1.85rem, 4vw, 2.45rem); letter-spacing: -0.02em; }
+h1 { margin: 0.24rem 0; font-size: clamp(1.85rem, 4vw, 2.45rem); letter-spacing: -0.02em; }
 .headline { margin: 0; color: var(--muted); font-weight: 600; }
 #summary { margin: 0.8rem 0 0; max-width: 66ch; color: color-mix(in hsl, var(--text) 80%, var(--muted)); }
 
@@ -241,3 +241,18 @@ body.dark .role-tag-sub {
   .profile-image { width: 112px; height: 112px; }
   .company-logo { width: 34px; height: 34px; }
 }
+
+a { color: var(--primary); }
+.topbar { flex-wrap: wrap; gap: .7rem; }
+.logo { text-decoration: none; }
+.logo:hover { text-decoration: underline; }
+.cards { grid-template-columns: repeat(auto-fit, minmax(min(100%, 235px), 1fr)); }
+.card p { margin: .45rem 0; }
+.about h4 { font-size: 1.45rem; color: var(--primary); }
+summary { cursor: pointer; }
+summary strong { font-size: 1.06rem; }
+summary small { display: block; color: var(--muted); }
+.timeline-item p { margin: .4rem 0; }
+.role-tags { margin-top: .7rem; }
+.company-logo { float: right; margin-left: .6rem; }
+@media (max-width: 440px) { .logo { font-size: .86rem; } }
