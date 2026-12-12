@@ -1,92 +1,266 @@
 <!doctype html>
 <html lang="en">
-  <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <meta name="description" content="Imtihan Ahmed leads retrieval evaluation at Netflix. Selected work in foundation models, large-scale recommendations, LLM post-training and distributed ML systems." />
-    <title>Imtihan Ahmed | ML Research Engineer at Netflix</title>
-    <link rel="preconnect" href="https://fonts.googleapis.com" />
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link
-      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"
-      rel="stylesheet"
-    />
-    <link rel="stylesheet" href="styles.css?v=19" />
-    <style>
-      #focusGrid .card:first-child h3 { font-size:clamp(1.45rem, 2.5vw, 2.1rem); letter-spacing:-.04em }
-      @media(max-width:800px) { #focusGrid .card:first-child h3 { font-size:1.13rem } }
-    #question small { display:block; color:var(--blue); margin-bottom:12px }
-    .comparison { grid-column:1/-1; display:grid; grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr)); gap:24px }
-      .comparison h3 { grid-column:1/-1 }
-      #question .comparison p { margin:0 }
-    </style>
-  </head>
-  <body id="top">
-    <header>
-      <nav class="topbar">
-        <a class="brand" href="#top" aria-label="Imtihan Ahmed home">IA<span>.</span></a>
-        <a href="#research">Research</a>
-        <a class="logo" href="#experience">Experience</a>
-        <a class="logo" href="#work">Work</a>
-        <button id="themeToggle" aria-label="Toggle color theme">Dark</button>
-      </nav>
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Imtihan Ahmed | Machine Learning Research Engineer at Netflix</title>
+  <meta name="description" content="Imtihan Ahmed is an ML Research Engineer at Netflix specializing in model evaluation, representation learning, large-scale recommendations and computationally efficient machine learning.">
+  <link rel="canonical" href="https://imtihan.github.io/personal_profile/">
+  <meta property="og:type" content="profile">
+  <meta property="og:url" content="https://imtihan.github.io/personal_profile/">
+  <meta property="og:title" content="Imtihan Ahmed | Machine Learning Research Engineer at Netflix">
+  <meta property="og:description" content="Imtihan Ahmed is an ML Research Engineer at Netflix specializing in model evaluation, representation learning, large-scale recommendations and computationally efficient machine learning.">
+  <meta property="og:image" content="https://imtihan.github.io/personal_profile/assets/profile-photo.jpg">
+  <meta property="og:image:alt" content="Portrait of Imtihan Ahmed">
+  <meta name="twitter:card" content="summary">
+  <link rel="icon" href="assets/ia.svg" type="image/svg+xml">
+  <script type="application/ld+json">{
+  "@context": "https://schema.org",
+  "@type": "Person",
+  "name": "Imtihan Ahmed",
+  "jobTitle": "ML Research Engineer",
+  "worksFor": {
+    "@type": "Organization",
+    "name": "Netflix"
+  },
+  "url": "https://imtihan.github.io/personal_profile/",
+  "image": "https://imtihan.github.io/personal_profile/assets/profile-photo.jpg",
+  "sameAs": [
+    "https://www.linkedin.com/in/imtihan-ahmed/",
+    "https://github.com/imtihan"
+  ]
+}</script>
+  <script src="script.js?v=21"></script>
+  <link rel="stylesheet" href="styles.css?v=21">
+</head>
+<body id="top">
+<a href="#main" class="skip">Skip to content</a>
+<header>
+  <nav aria-label="Main">
+    <a href="#top" class="brand" aria-label="Imtihan Ahmed home">IA<span>.</span></a>
+    <a href="#research">Research</a>
+    <a href="#experience">Experience</a>
+    <a href="#publications">Publications</a>
+    <button hidden id="theme" type="button" aria-label="Toggle dark theme" aria-pressed="false">
+      <svg viewBox="0 0 24 24" width="20" height="20" stroke="currentColor" stroke-width="1.7" fill="none" aria-hidden="true">
+        <path class="moon" d="M20 14A9 9 0 0 1 10 3a9 9 0 1 0 10 11Z"/>
+        <g class="sun"><circle cx="12" cy="12" r="4"/><path d="M12 1v3m0 16v3M1 12h3m16 0h3M4 4l2 2m12 12 2 2M4 20l2-2M18 6l2-2"/></g>
+      </svg>
+    </button>
+  </nav>
+</header>
+<main id="main">
+  <section class="hero" aria-labelledby="name">
+    <div class="identity">
+      <p class="label">New York City</p>
+      <h1 id="name">Imtihan Ahmed</h1>
+      <p class="role">ML Research Engineer at Netflix</p>
+    </div>
+    <div class="intro">
+      <p>I lead retrieval evaluation at Netflix, defining how research and engineering teams compare and select foundation models for large-scale recommendation systems.</p>
+      <p>My research focuses on representation learning, training data quality and computational efficiency. Previously, I worked on language model distillation at Pinterest, model evaluation at Mozilla.ai and recommendations at Meta.</p>
+      <div class="links"><a class="primary" href="https://www.linkedin.com/in/imtihan-ahmed/" target="_blank" rel="noopener noreferrer">LinkedIn <svg aria-hidden="true" width="14" height="14" viewBox="0 0 16 16" stroke="currentColor" stroke-width="1.7" fill="none"><path d="M3 13 13 3M4 3h9v9"/></svg></a> <a class="external" href="https://github.com/imtihan" target="_blank" rel="noopener noreferrer">GitHub <svg aria-hidden="true" width="14" height="14" viewBox="0 0 16 16" stroke="currentColor" stroke-width="1.7" fill="none"><path d="M3 13 13 3M4 3h9v9"/></svg></a></div>
+    </div>
+    <img class="portrait" src="assets/portrait.webp" width="922" height="1150" alt="Imtihan Ahmed standing among stone columns" fetchpriority="high">
+  </section>
 
-      <section class="hero-content">
-        <img width="922" height="1150" id="profileImage" class="profile-image" src="assets/profile-photo.jpg" alt="Imtihan Ahmed profile picture" />
-        <div>
-          <p class="eyebrow">New York City</p>
-          <h1>Imtihan Ahmed</h1>
-          <p id="headline" class="headline"></p>
-          <p id="summary"></p>
-          <p class="history">My earlier research spans language model distillation at Pinterest, LLM evaluation at Mozilla.ai and large-scale recommendations at Meta.</p>
-          <div class="cta-row">
-            <a id="githubLink" class="btn primary" href="https://github.com/imtihan" target="_blank" rel="noreferrer">GitHub ↗</a>
-            <a id="linkedinLink" class="btn" href="https://www.linkedin.com/in/imtihan-ahmed/" target="_blank" rel="noreferrer">LinkedIn ↗</a>
-          </div>
-        </div>
-      </section>
-    </header>
+  <section class="impact" aria-labelledby="impact">
+    <h2 id="impact" class="label">Selected impact</h2>
+    <div class="results">
+      <article>
+        <div class="org"><span class="mark netflix" aria-hidden="true"><img src="assets/logos/companies/netflix.svg" width="32" height="32" alt=""></span>Netflix</div>
+        <h3>Efficient retrieval</h3>
+        <p>Preserved ranking quality while reducing the number of candidates and the GPU capacity required.</p>
+      </article>
+      <article>
+        <div class="org"><span class="mark pinterest" aria-hidden="true"><img src="assets/logos/companies/pinterest.svg" width="32" height="32" alt=""></span>Pinterest</div>
+        <h3>95% fewer tokens</h3>
+        <p>The multilingual extraction pipeline doubled the share of products with complete metadata.</p>
+      </article>
+      <article>
+        <div class="org"><span class="mark meta" aria-hidden="true"><img src="assets/logos/companies/meta.svg" width="32" height="32" alt=""></span>Meta</div>
+        <h3>+2.5% engagement</h3>
+        <p>Online A/B tests measured the lift from new candidate sources and recommendation model updates.</p>
+      </article>
+    </div>
+  </section>
 
-    <main class="container main-stack">
-      <section aria-label="Selected results" class="about">
-        
-        <div id="focusGrid" class="cards"></div>
-      </section>
+  <section id="research">
+    <h2>Selected research</h2>
+    <div class="studies">
+      <article>
+        <p class="label">Netflix</p>
+        <h3>Evaluating retrieval models against online outcomes</h3>
+        <p>I compare offline benchmarks with online results to identify which gains translate into better recommendations. Controlled ablations isolate how training data composition, interaction filtering and sampling affect retrieval quality.</p>
+      </article>
+      <article>
+        <p class="label">Netflix · Meta</p>
+        <h3>Representation learning for large-scale recommendations</h3>
+        <p>At Netflix, I evaluate how transformer models represent user behavior and items for retrieval. At Meta, I compared graphs linking users directly with graphs connecting them through shared interests to generate creator recommendations.</p>
+      </article>
+      <article>
+        <p class="label">Netflix</p>
+        <h3>Optimizing retrieval under a fixed candidate budget</h3>
+        <p>Each retrieval model competes for a share of the same budget. I used greedy search to compare combinations, then checked performance across user segments. The selected combinations preserved downstream ranking quality with fewer candidates.</p>
+      </article>
+      <article>
+        <p class="label">Pinterest</p>
+        <h3>Distilling language models for efficient extraction</h3>
+        <p>To replace XGBoost classifiers for multilingual product extraction, I used larger models to label training examples. I then instruction-tuned Qwen models with fewer than a billion parameters using QLoRA. This work followed the earlier <a href="#kdd">published extraction system</a>.</p>
+      </article>
+      <article>
+        <p class="label">Mozilla.ai</p>
+        <h3>Measuring agreement between human and model evaluators</h3>
+        <p>I designed rubrics for research assistant responses and measured agreement between human reviewers and language model judges using Cohen’s and Fleiss’ kappa.</p>
+      </article>
+      <article>
+        <p class="label">Netflix · Ongoing research</p>
+        <h3>Evaluation-driven research agents</h3>
+        <p>My current work explores how agents can diagnose training gaps from evaluation results and prioritize follow-up experiments within a fixed compute budget.</p>
+      </article>
+    </div>
+  </section>
 
-      <section id="research">
-        <h2>Selected research</h2>
-        <div id="topics" role="group" aria-label="Select a research project"></div>
-        <article id="question" aria-live="polite"></article>
-      </section>
-      <section id="experience" class="section experience">
-        <h2>Experience</h2>
-        <div id="timeline" class="timeline"></div>
-      </section>
+  <section id="experience">
+    <h2>Experience</h2>
+    <details class="job" open>
+      <summary>
+        <span class="mark netflix" aria-hidden="true"><img src="assets/logos/companies/netflix.svg" width="32" height="32" alt=""></span>
+        <span class="position"><strong>Netflix</strong> <span>ML Research Engineer</span></span>
+        <span class="dates">Jun 2026 – Present</span>
+        <span class="scope">Lead retrieval evaluation and model selection across research and engineering teams.</span>
+      </summary>
+      <ul>
+          <li>Define the evaluation roadmap, benchmark datasets and release criteria for retrieval models.</li>
+          <li>Run controlled experiments to identify training signals that improve retrieval quality and study how offline metrics track online results.</li>
+          <li>Optimized model combinations under a fixed candidate budget, reducing GPU requirements while preserving ranking quality.</li>
+          <li>Investigate how research agents can prioritize experiments under compute constraints.</li>
+      </ul>
+    </details>
+    <details class="job">
+      <summary>
+        <span class="mark pinterest" aria-hidden="true"><img src="assets/logos/companies/pinterest.svg" width="32" height="32" alt=""></span>
+        <span class="position"><strong>Pinterest</strong> <span>Senior Machine Learning Engineer</span></span>
+        <span class="dates">Aug 2024 – Jun 2026</span>
+        <span class="scope">Led the transition to compact language models for multilingual product extraction.</span>
+      </summary>
+      <ul>
+          <li>Set the technical direction for replacing XGBoost classifiers with compact language models.</li>
+          <li>Developed teacher-supervised datasets and fine-tuned Qwen models. The multilingual pipeline cut token usage by 95% and doubled complete metadata coverage.</li>
+          <li>Introduced automated LLM scoring alongside human review, increasing validation capacity 100×.</li>
+          <li>Designed distributed inference pipelines with Ray, achieving over 90% extraction accuracy while reducing compute costs by 60%.</li>
+          <li>Defined technical roadmaps, reviewed modeling proposals and mentored and onboarded engineers.</li>
+      </ul>
+    </details>
+    <details class="job">
+      <summary>
+        <span class="mark mozilla" aria-hidden="true"><img src="assets/logos/companies/mozilla.svg" width="32" height="32" alt=""></span>
+        <span class="position"><strong>Mozilla.ai</strong> <span>Senior Machine Learning Engineer</span></span>
+        <span class="dates">Aug 2023 – Aug 2024</span>
+        <span class="scope">Designed post-training experiments and statistical evaluations for research assistants.</span>
+      </summary>
+      <ul>
+          <li>Compared language model architectures, model sizes, training strategies and quantization methods for research assistants.</li>
+          <li>Fine-tuned models across the GPT, Llama and Mistral families using supervised fine-tuning, LoRA and QLoRA.</li>
+          <li>Designed scoring rubrics for retrieval-augmented generation and measured agreement between LLM judges and human evaluators using Cohen’s and Fleiss’ kappa.</li>
+          <li>Integrated automated evaluation and inference into ML platforms using Transformers, Ragas, vLLM and LangChain.</li>
+      </ul>
+    </details>
+    <details class="job">
+      <summary>
+        <span class="mark meta" aria-hidden="true"><img src="assets/logos/companies/meta.svg" width="32" height="32" alt=""></span>
+        <span class="position"><strong>Meta</strong> <span>Machine Learning Engineer</span></span>
+        <span class="dates">May 2022 – Jul 2023</span>
+        <span class="scope">Developed multi-task models and graph-based candidate sources for creator recommendations.</span>
+      </summary>
+      <ul>
+          <li>Developed multi-task neural networks that jointly predicted multiple engagement outcomes for creator recommendations.</li>
+          <li>Built new candidate sources from billions of interactions, comparing user–user graphs with user–topic–user graphs to capture shared interests.</li>
+          <li>Investigated training label quality, feature normalization and popularity bias. Grouped affinity scores into buckets to reduce the influence of creator popularity.</li>
+          <li>New candidate sources and model updates contributed to a 2.5% engagement lift in online A/B tests.</li>
+      </ul>
+    </details>
+    <details class="earlier">
+      <summary>Earlier experience <span>2017–2022</span></summary>
+      <article class="past">
+        <span class="mark wish" aria-hidden="true"><img src="assets/logos/companies/wish.svg" width="32" height="32" alt=""></span>
+        <div><h3>Wish <span>Software Engineer</span></h3><p>Migrated data pipelines to Presto and implemented merchant policy features.</p></div>
+        <span class="dates">Jan 2022 – May 2022</span>
+      </article>
+      <article class="past">
+        <span class="mark toronto" aria-hidden="true"><img src="assets/logos/companies/toronto.svg" width="32" height="32" alt=""></span>
+        <div><h3>University of Toronto <span>Graduate Machine Learning Researcher</span></h3><p>Fine-tuned GPT-2 and T5 for therapeutic dialogue and BERT for technique classification. Designed and conducted a participant study of a smoking cessation chatbot, supervised student developers and taught graduate courses. <a href="#jmir">Related publication</a></p></div>
+        <span class="dates">Jan 2020 – Dec 2021</span>
+      </article>
+      <article class="past">
+        <span class="mark ibm" aria-hidden="true"><img src="assets/logos/companies/ibm.svg" width="32" height="32" alt=""></span>
+        <div><h3>IBM <span>Software Engineer</span></h3><p>Developed sentiment analysis pipelines and a street-level flood detection system.</p></div>
+        <span class="dates">Mar 2019 – Jan 2020</span>
+      </article>
+      <article class="past">
+        <span class="mark cisco" aria-hidden="true"><img src="assets/logos/companies/cisco.svg" width="32" height="32" alt=""></span>
+        <div><h3>Cisco Systems <span>Software Engineer</span></h3><p>Built throughput dashboards and workload simulators for infrastructure testing.</p></div>
+        <span class="dates">May 2018 – Dec 2018</span>
+      </article>
+      <article class="past">
+        <span class="mark alberta" aria-hidden="true"><img src="assets/logos/companies/alberta.svg" width="32" height="32" alt=""></span>
+        <div><h3>University of Alberta <span>Research Assistant</span></h3><p>Designed programming assignments for more than 100 students.</p></div>
+        <span class="dates">Sep – Dec 2017</span>
+      </article>
+    </details>
+  </section>
 
-      <section id="work" class="section projects">
-        <h2>Publications & teaching</h2>
-        <div id="projects" class="cards"></div>
-      </section>
+  <section id="publications">
+    <span id="work"></span>
+    <h2>Publications &amp; teaching</h2>
+    <article class="paper" id="kdd">
+      <p class="label">ACM SIGKDD · 2025</p>
+      <div>
+        <h3>Cross-Domain Web Information Extraction at Pinterest</h3>
+        <p class="byline">Michael Farag, Patrick Halina, Andrey Zaytsev, Alekhya Munagala, <strong>Imtihan Ahmed</strong> and Junhao Wang</p>
+        <p>I developed labeling methods and trained and evaluated models for extracting structured product attributes from web pages.</p>
+        <div class="links"><a href="https://dl.acm.org/doi/10.1145/3711896.3737207" target="_blank" rel="noopener noreferrer">Paper <svg aria-hidden="true" width="14" height="14" viewBox="0 0 16 16" stroke="currentColor" stroke-width="1.7" fill="none"><path d="M3 13 13 3M4 3h9v9"/></svg></a> <a href="https://arxiv.org/abs/2508.01096" target="_blank" rel="noopener noreferrer">Preprint <svg aria-hidden="true" width="14" height="14" viewBox="0 0 16 16" stroke="currentColor" stroke-width="1.7" fill="none"><path d="M3 13 13 3M4 3h9v9"/></svg></a></div>
+      </div>
+    </article>
+    <article class="paper" id="jmir">
+      <p class="label">JMIR Mental Health · 2023</p>
+      <div>
+        <h3>A Motivational Interviewing Chatbot With Generative Reflections for Increasing Readiness to Quit Smoking: Iterative Development Study</h3>
+        <p class="byline">Andrew Brown, Ash Tanuj Kumar, Osnat Melamed, <strong>Imtihan Ahmed</strong> et al.</p>
+        <p>I designed and conducted the participant study, deployed the dialogue system on AWS and analyzed participant responses.</p>
+        <div class="links"><a href="https://doi.org/10.2196/49132" target="_blank" rel="noopener noreferrer">Paper <svg aria-hidden="true" width="14" height="14" viewBox="0 0 16 16" stroke="currentColor" stroke-width="1.7" fill="none"><path d="M3 13 13 3M4 3h9v9"/></svg></a></div>
+      </div>
+    </article>
+    <article class="paper teaching">
+      <p class="label">Teaching · DataCamp</p>
+      <div>
+        <h3><a href="https://www.datacamp.com/courses/working-with-llama-3" target="_blank" rel="noopener noreferrer">Working with Llama 3 <svg aria-hidden="true" width="14" height="14" viewBox="0 0 16 16" stroke="currentColor" stroke-width="1.7" fill="none"><path d="M3 13 13 3M4 3h9v9"/></svg></a></h3>
+        <p>Course author and instructor. A practical introduction to running Llama locally, prompting, generating structured output and managing multi-turn conversations.</p>
+      </div>
+    </article>
+  </section>
 
+  <section id="expertise">
+    <h2>Technical expertise</h2>
+    <dl>
+      <div><dt>Experimental methods</dt><dd>Benchmark design, controlled ablations, online A/B testing, offline–online correlation, bias analysis and inter-rater agreement</dd></div>
+      <div><dt>Machine learning</dt><dd>Transformers, representation learning, multi-task prediction, graph retrieval, supervised fine-tuning, distillation and training data optimization</dd></div>
+      <div><dt>Optimization and ML systems</dt><dd>Constrained model composition, candidate generation, distributed inference, quantization, parameter-efficient fine-tuning and large-scale data processing</dd></div>
+      <div><dt>Languages and frameworks</dt><dd>Python, SQL, Java, PyTorch, TensorFlow, Hugging Face Transformers, Ray, Spark, vLLM, FAISS, AWS, Docker and Kubernetes</dd></div>
+    </dl>
+  </section>
 
-
-      <section>
-        <h2>Methods & tools</h2>
-        <div class="cards">
-          <article class="card"><h3>Experimental design</h3><p>A/B testing, controlled ablations, offline–online metric correlation, inter-rater agreement, bias analysis</p></article>
-          <article class="card"><h3>Modeling</h3><p>Representation learning, multi-task prediction, graph retrieval, supervised fine-tuning, knowledge distillation</p></article>
-          <article class="card"><h3>Research engineering</h3><p>Hugging Face Transformers, Ray, Ragas, vLLM, LangChain, AWS SageMaker</p></article>
-        </div>
-      </section>
-      <section class="section education">
-        <h2>Education</h2>
-        <div id="education" class="cards"></div>
-      </section>
-    </main>
-    <footer class="container footer">
-      <span>Imtihan Ahmed</span><a href="#top">Back to top ↑</a>
-    </footer>
-
-    <script src="script.js?v=20"></script>
-  </body>
+  <section id="education">
+    <h2>Education</h2>
+    <div class="schools">
+      <div><img src="assets/logos/companies/toronto.svg" width="152" height="60" loading="lazy" alt="University of Toronto"><p>MS in Computer Engineering</p></div>
+      <div><img src="assets/logos/companies/alberta.svg" width="152" height="60" loading="lazy" alt="University of Alberta"><p>BS in Mathematics and Computer Science</p></div>
+    </div>
+  </section>
+</main>
+<footer id="contact">
+  <h2>Contact</h2>
+  <div class="links"><a class="primary" href="https://www.linkedin.com/in/imtihan-ahmed/" target="_blank" rel="noopener noreferrer">LinkedIn <svg aria-hidden="true" width="14" height="14" viewBox="0 0 16 16" stroke="currentColor" stroke-width="1.7" fill="none"><path d="M3 13 13 3M4 3h9v9"/></svg></a> <a class="external" href="https://github.com/imtihan" target="_blank" rel="noopener noreferrer">GitHub <svg aria-hidden="true" width="14" height="14" viewBox="0 0 16 16" stroke="currentColor" stroke-width="1.7" fill="none"><path d="M3 13 13 3M4 3h9v9"/></svg></a><a href="#top">Back to top</a></div>
+</footer>
+</body>
 </html>
