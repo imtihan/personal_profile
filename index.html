@@ -10,64 +10,73 @@
       href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"
       rel="stylesheet"
     />
-    <link rel="stylesheet" href="styles.css" />
+    <link rel="stylesheet" href="styles.css?v=12" />
   </head>
   <body id="top">
-    <div class="bg-orb orb-1" aria-hidden="true"></div>
-    <div class="bg-orb orb-2" aria-hidden="true"></div>
-
-    <header class="hero container">
+    <header>
       <nav class="topbar">
+        <a class="brand" href="#top" aria-label="Imtihan Ahmed home">IA<span>.</span></a>
+        <a href="#research">Research</a>
         <a class="logo" href="#experience">Experience</a>
-        <a class="logo" href="#work">Selected work</a>
+        <a class="logo" href="#work">Work</a>
         <button id="themeToggle" aria-label="Toggle color theme">☀️ Light</button>
       </nav>
 
       <section class="hero-content">
         <img id="profileImage" class="profile-image" src="assets/profile-photo.jpg" alt="Imtihan Ahmed profile picture" />
         <div>
-          <p class="eyebrow">Netflix · New York City</p>
+          <p class="eyebrow">New York City</p>
           <h1>Imtihan Ahmed</h1>
           <p id="headline" class="headline"></p>
           <p id="summary"></p>
           <div class="cta-row">
-            <a id="githubLink" class="btn primary" href="https://github.com/imtihan" target="_blank" rel="noreferrer">GitHub</a>
-            <a id="linkedinLink" class="btn" href="https://www.linkedin.com/in/imtihan-ahmed/" target="_blank" rel="noreferrer">LinkedIn</a>
+            <a id="githubLink" class="btn primary" href="https://github.com/imtihan" target="_blank" rel="noreferrer">GitHub ↗</a>
+            <a id="linkedinLink" class="btn" href="https://www.linkedin.com/in/imtihanahmed/" target="_blank" rel="noreferrer">LinkedIn ↗</a>
           </div>
         </div>
       </section>
     </header>
 
     <main class="container main-stack">
-      <section class="section about">
-        <h3>Selected results</h3>
+      <section aria-label="Selected results" class="about">
+        
         <div id="focusGrid" class="cards"></div>
       </section>
 
+      <section id="research">
+        <h2>Research</h2>
+        <div id="topics" role="group" aria-label="Research focus"></div>
+        <article id="question" aria-live="polite"></article>
+      </section>
       <section id="experience" class="section experience">
-        <h3>Experience</h3>
+        <h2>Experience</h2>
         <div id="timeline" class="timeline"></div>
       </section>
 
       <section id="work" class="section projects">
-        <h3>Publications & teaching</h3>
+        <h2>Publications & teaching</h2>
         <div id="projects" class="cards"></div>
       </section>
 
-      <section class="section skills">
-        <h3>Languages & tools</h3>
-        <div id="techIcons" class="icon-grid"></div>
-      </section>
 
+
+      <section>
+        <h2>Technical skills</h2>
+        <div class="cards">
+          <article class="card"><h3>Methods</h3><p>A/B testing, graph theory, representation learning, retrieval-augmented generation, knowledge distillation</p></article>
+          <article class="card"><h3>Model development</h3><p>Python, PyTorch, TensorFlow, Hugging Face Transformers, PEFT, QLoRA, Ragas</p></article>
+          <article class="card"><h3>Systems</h3><p>Ray, Spark, vLLM, FAISS, SQL, Java, Docker, Kubernetes, AWS</p></article>
+        </div>
+      </section>
       <section class="section education">
-        <h3>Education</h3>
+        <h2>Education</h2>
         <div id="education" class="cards"></div>
       </section>
     </main>
     <footer class="container footer">
-      <a href="#top">Back to top ↑</a>
+      <span>Imtihan Ahmed</span><a href="#top">Back to top ↑</a>
     </footer>
 
-    <script src="script.js"></script>
+    <script src="script.js?v=12"></script>
   </body>
 </html>
