@@ -9,8 +9,8 @@ const profileData = {
     },
     {
       "company": "Pinterest",
-      "title": "95%",
-      "description": "fewer tokens while doubling the share of products with complete metadata"
+      "title": "100×",
+      "description": "validation capacity by combining automated LLM scoring with human review."
     },
     {
       "company": "Meta",
@@ -48,7 +48,7 @@ const profileData = {
       "highlights": [
         "I owned the technical direction of product extraction, leading the transition from XGBoost classifiers to compact language models across languages.",
         "I designed teacher-supervised datasets and fine-tuned Qwen models for structured extraction. We doubled the share of products with complete metadata while reducing token use by 95%.",
-        "I built distributed inference pipelines with Ray and scaled validation capacity 100× by combining automated scoring with human review.",
+        "I built distributed inference pipelines with Ray and introduced LLM-based validation for extracted product attributes. Automated scoring let us evaluate far more samples while keeping human reviewers in the loop, increasing validation capacity 100×.",
         "I wrote technical roadmaps, reviewed modeling proposals, mentored engineers and onboarded senior hires."
       ],
       "focus": "Multilingual extraction and model distillation"
