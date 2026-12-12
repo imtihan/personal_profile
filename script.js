@@ -1,6 +1,6 @@
 const profileData = {
   "headline": "ML Research Engineer at Netflix",
-  "summary": "I train and evaluate foundation models. At Netflix, I lead research on how well our models select titles for each viewer and whether improvements in offline tests translate into better recommendations.",
+  "summary": "I train and evaluate foundational machine learning models. At Netflix, I lead research on how well our models select titles for each viewer and whether improvements in offline tests translate into better recommendations.",
   "focusAreas": [
     {
       "title": "95%",
@@ -216,6 +216,34 @@ function renderTopSection() {
   el.summary.textContent = profileData.summary;
 }
 
+const brands = {
+  Netflix: 'netflix', Pinterest: 'pinterest', 'Mozilla.ai': 'mozilla', Meta: 'meta',
+  Wish: 'wish', IBM: 'ibm', 'Cisco Systems': 'cisco',
+  'University of Toronto': 'toronto', 'University of Alberta': 'alberta'
+};
+
+function mark(name, full = false) {
+  const key = brands[name];
+  if (!key) return '';
+  const url = 'assets/logos/companies/' + key + '.svg';
+  if (full) return `<img class="wordmark" src="${url}" alt="">`;
+  return `<span aria-hidden="true" class="mark ${key}" style="--asset:url('${url}')"></span>`;
+}
+
+// Decorative line studies for the three research topics.
+function study(topic) {
+  const lines = Array.from({length: 24}, (_, i) => {
+    const t = i / 23;
+    const paths = [
+      `M0 ${30+i*6} C110 ${260-i*10} 170 ${-120+i*13} 320 ${40+i*5}`,
+      `M0 ${i*9} Q150 ${200-i*9} 320 ${25+i*7}`,
+      `M0 ${180-i*6} C240 ${-40+i*4} 90 ${290-i*6} 320 ${i*8}`
+    ];
+    return `<path d="${paths[topic]}" opacity="${0.35+t*0.65}"/>`;
+  });
+  return `<svg class="study" viewBox="0 0 320 210" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.5">${lines.join('')}</svg>`;
+}
+
 function renderTimeline() {
   el.timeline.className = 'timeline';
 
@@ -228,13 +256,13 @@ function renderTimeline() {
       return `
         <details class="timeline-item interactive-box" ${item.company === 'Netflix' ? 'open' : ''}>
           <summary>
-
-            <strong>${item.company}</strong> · ${item.role}
+            ${mark(item.company)}
+            <span class="position"><strong>${item.company}</strong><span>${item.role}</span></span>
             <small>${item.period}</small>
-            <span class="lead">${lead}</span>
           </summary>
+          <div class="role-body"><p class="lead">${lead}</p>
           <ul>${details.map(line => `<li>${line}</li>`).join('')}</ul>
-          <div class="role-tags">${tags}</div>
+          <div class="role-tags">${tags}</div></div>
         </details>
       `;
     })
@@ -247,7 +275,7 @@ function renderCards(container, items) {
       const link = item.link
         ? `<a class="card-link" href="${item.link}" target="_blank" rel="noreferrer">${item.linkLabel || 'Open'}</a>`
         : '';
-      return `<article class="card interactive-box">${item.company ? `<small>${item.company}</small>` : ""}<h3>${item.title}</h3><p>${item.description}</p>${link}</article>`;
+      return `<article class="card interactive-box">${item.company ? `<small>${mark(item.company)}${item.company}</small>` : mark(item.title, true)}<h3>${item.title}</h3><p>${item.description}</p>${link}</article>`;
     })
     .join('');
 }
@@ -260,7 +288,7 @@ function renderResearch() {
     button.textContent = name;
     button.onclick = () => {
       for (const option of group.children) option.setAttribute('aria-pressed', String(option === button));
-      panel.innerHTML = `<h3>${title}</h3><p>${description}</p>`;
+      panel.innerHTML = `<div><h3>${title}</h3><p>${description}</p></div>${study(index)}`;
     };
     group.append(button);
     if (!index) button.click();
