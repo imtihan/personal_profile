@@ -1,11 +1,11 @@
 const profileData = {
   "headline": "ML Research Engineer at Netflix",
-  "summary": "I lead retrieval evaluation for foundational ML models at Netflix. I set benchmarks and release criteria across research and engineering teams, and build distributed systems to test which models improve recommendations.",
+  "summary": "My work at Netflix explores how to evaluate foundational ML models for retrieval. A central question is which offline metrics best predict improvements in recommendation quality. That question guides the evaluation strategy I lead across research and engineering teams.",
   "focusAreas": [
     {
       "company": "Netflix",
-      "title": "< 1 hour",
-      "description": "to benchmark production retrieval models across millions of users"
+      "title": "Benchmarks",
+      "description": "Established the offline retrieval metrics used to select models and assess production readiness."
     },
     {
       "company": "Pinterest",
@@ -30,7 +30,7 @@ const profileData = {
       ],
       "highlights": [
         "I set the technical roadmap for retrieval evaluation and work with research and engineering teams to decide which model changes are ready for production.",
-        "I built reusable PyTorch libraries for distributed checkpoint evaluation, ranking backtests and automated regression detection. Teams can benchmark production retrievers across millions of users in under an hour.",
+        "I built reusable PyTorch libraries for distributed checkpoint evaluation, ranking backtests and automated regression detection. Teams use these tools to benchmark production retrievers across millions of users.",
         "I developed a greedy search algorithm to combine retrieval models under a fixed candidate budget. We preserved downstream ranking quality while reducing the number of titles scored and the GPU capacity required.",
         "I run training data ablations and study how closely offline metrics track online outcomes. These results guide model selection and the next round of experiments."
       ],
