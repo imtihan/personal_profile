@@ -75,9 +75,13 @@ button svg { display:block }
 .results p { line-height:1.5 }
 .studies article { border-top:1px solid var(--line); padding-top:20px }
 .studies h3 { margin:10px 0 13px; font-size:clamp(25px,2.4vw,29px) }
-.studies article:nth-child(n+5) h3 { font-size:23px }
-.studies article:last-child .label { color:var(--body) }
-.studies article:last-child .label:before { content:''; display:inline-block; border:2px solid var(--accent); width:7px; height:7px; border-radius:50%; margin-right:9px }
+@media (min-width:960px) {
+  .studies { grid-template-columns:repeat(3,minmax(0,1fr)); gap:4% }
+  .studies h3 { font-size:clamp(24px,2.1vw,27px) }
+}
+@media (max-width:959px) {
+  .studies { grid-template-columns:1fr }
+}
 
 /* Company marks */
 .mark { display:grid; place-items:center; width:48px; height:48px; border:1px solid #dde2e9; background:white; border-radius:11px; flex:none; overflow:hidden }
