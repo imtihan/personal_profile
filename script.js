@@ -1,218 +1,257 @@
 const profileData = {
-  name: 'Imtihan Ahmed',
-  headline:
-    'Building production ML and LLM systems that are efficient, reliable, and aligned with real product outcomes.',
-  summary:
-    'I build machine learning systems from idea to production. My work includes multilingual LLM extraction, recommendation ranking at scale, and practical evaluation pipelines that improve model quality, reliability, and business impact.',
-  linkedin: 'https://www.linkedin.com',
-  github: 'https://github.com/imtihan',
-  profileImage: 'assets/profile-photo.jpg',
-  focusAreas: [
+  "headline": "ML Research Engineer at Netflix",
+  "summary": "I lead evaluation for the models that choose which titles Netflix considers for each viewer. I study when better offline scores translate into better recommendations, and how much ranking work we can save without sacrificing quality.",
+  "focusAreas": [
     {
-      title: 'Production LLM Systems',
-      description:
-        'Designed end-to-end LLM workflows for extraction and generation use cases, including inference optimization and human-in-the-loop validation.',
+      "title": "Under an hour",
+      "description": "At Netflix, my evaluation tools benchmark all production retrieval models across millions of users."
     },
     {
-      title: 'Recommendation & Ranking',
-      description:
-        'Improved candidate generation and model quality for large-scale recommendation systems with measurable engagement gains.',
+      "title": "2× coverage",
+      "description": "At Pinterest, we doubled the share of catalog items with complete metadata while using 95% fewer tokens."
     },
     {
-      title: 'Evaluation & Reliability',
-      description:
-        'Built robust quality pipelines using framework-based evaluation and tighter offline/online alignment to improve model trustworthiness.',
-    },
+      "title": "2.5% lift",
+      "description": "At Meta, graph-based recommendations increased engagement in an online A/B test."
+    }
   ],
-  experience: [
+  "experience": [
     {
-      type: 'Industry',
-      logo: 'assets/logos/companies/pinterest.svg',
-      tags: ['Llama 3 + distilled SLM routing', 'Ray Serve batch inference', 'XGBoost attribute classification'],
-      subTags: ['Multilingual information extraction', 'Human-in-the-loop annotation', 'Offline↔online metric alignment'],
-      role: 'Senior Machine Learning Engineer',
-      company: 'Pinterest',
-      period: 'Aug 2024 – Present',
-      highlights: [
-        'Built multilingual extraction pipelines that combine LLM and SLM models to produce clean, structured product metadata from global web crawl data.',
-        'Expanded human-in-the-loop labeling and QA workflows using LLM-assisted review so model feedback cycles became faster and more consistent.',
-        'Deployed unified inference services with Ray so distributed extraction jobs could run reliably at scale with better throughput.',
-        'Improved XGBoost product-attribute models by unifying training data, which helped offline metrics better match online behavior.',
+      "company": "Netflix",
+      "role": "ML Research Engineer",
+      "period": "Jun 2026 – Present",
+      "tags": [
+        "PyTorch",
+        "Transformers",
+        "Approximate nearest neighbors"
       ],
+      "highlights": [
+        "I define benchmarks and release criteria for retrieval models across research and engineering teams.",
+        "I built distributed tools to compare checkpoints, replay ranking experiments and flag regressions.",
+        "I test how filtering and sampling training data affect recommendations and which combinations of retrieval models preserve ranking quality within a fixed budget.",
+        "I’m developing research agents that use evaluation results to choose the next experiment."
+      ]
     },
     {
-      type: 'Industry',
-      logo: 'assets/logos/companies/mozilla.svg',
-      tags: ['LoRA/QLoRA fine-tuning', 'Ragas + LLM-as-a-judge evaluation', 'Transformers inference with vLLM'],
-      subTags: ['RAG groundedness scoring', 'Quantization-aware deployment', 'Prompt + retrieval optimization'],
-      role: 'Senior Machine Learning Engineer',
-      company: 'Mozilla.ai',
-      period: 'Aug 2023 – Aug 2024',
-      highlights: [
-        'Fine-tuned GPT, Llama, and Mistral models for domain-specific generation with LoRA/QLoRA and quantization to improve efficiency and quality.',
-        'Built RAG evaluation pipelines with Ragas and LLM-as-a-judge scoring to track groundedness, relevance, and answer quality in a clear way.',
-        'Used Python, SQL, Hugging Face Transformers, vLLM, and LangChain to move LLM experiments into repeatable production-style evaluation cycles.',
+      "logo": "assets/logos/companies/pinterest.svg",
+      "tags": [
+        "Qwen",
+        "QLoRA",
+        "Ray"
       ],
+      "role": "Senior Machine Learning Engineer",
+      "company": "Pinterest",
+      "period": "Aug 2024 – Jun 2026",
+      "highlights": [
+        "I led the shift from XGBoost classifiers to compact language models that extract product attributes from multilingual web pages.",
+        "I used instruction tuning and knowledge distillation to train models with fewer than a billion parameters.",
+        "Our distributed inference pipeline exceeded 90% extraction accuracy and cut compute costs by 60%. I also developed datasets and evaluations for our KDD paper."
+      ]
     },
     {
-      type: 'Industry',
-      logo: 'assets/logos/companies/meta.svg',
-      tags: ['Two-tower retrieval pipelines', 'Learning-to-rank recommenders', 'Large-scale implicit feedback modeling'],
-      subTags: ['Candidate generation', 'Feature store training data', 'Engagement lift experimentation'],
-      role: 'Machine Learning Engineer',
-      company: 'Meta',
-      period: 'May 2022 – Jul 2023',
-      highlights: [
-        'Trained creator recommendation and ranking models on large behavioral datasets, improving offline quality over production baselines.',
-        'Built candidate generation pipelines from large-scale user interaction signals to supply strong inputs to ranking models.',
-        'Launched new retrieval sources that improved recommendation relevance and produced measurable engagement lift.',
+      "logo": "assets/logos/companies/mozilla.svg",
+      "tags": [
+        "LoRA",
+        "QLoRA",
+        "Retrieval-augmented generation"
       ],
+      "role": "Senior Machine Learning Engineer",
+      "company": "Mozilla.ai",
+      "period": "Aug 2023 – Aug 2024",
+      "highlights": [
+        "I compared model sizes and fine-tuning methods for research assistants.",
+        "I designed scoring rubrics for generated answers and measured how closely model ratings agreed with human reviewers using Cohen’s and Fleiss’ kappa."
+      ]
     },
     {
-      type: 'Industry',
-      logo: 'assets/logos/companies/wish.svg',
-      tags: ['Presto query optimization', 'Treasure Data to Presto migration', 'Policy-rule backend services'],
-      subTags: ['ML data readiness pipelines', 'Low-latency analytics infra', 'Production monitoring'],
-      role: 'Software Engineer',
-      company: 'Wish',
-      period: 'Jan 2022 – May 2022',
-      highlights: [
-        'Migrated production data pipelines from Treasure Data to Presto, reducing query latency and improving reliability for downstream ML and product systems.',
-        'Delivered merchant policy and violations system updates that improved rule-based enforcement in regulated markets.',
+      "logo": "assets/logos/companies/meta.svg",
+      "tags": [
+        "Multi-task learning",
+        "Graph retrieval"
       ],
+      "role": "Machine Learning Engineer",
+      "company": "Meta",
+      "period": "May 2022 – Jul 2023",
+      "highlights": [
+        "I built models that predict several types of engagement and adjusted training labels to reduce popularity bias.",
+        "I used shared interests to connect people through topics and generate creator recommendations from billions of interactions."
+      ]
     },
     {
-      type: 'Research',
-      logo: 'assets/logos/companies/utoronto.svg',
-      tags: ['Therapeutic dialogue modeling', 'SageMaker training + deployment', 'NLP dataset design + curation'],
-      subTags: ['Conversational AI evaluation', 'Clinical-domain annotation', 'End-to-end experiment loops'],
-      role: 'Graduate Machine Learning Researcher',
-      company: 'University of Toronto',
-      period: 'Jan 2020 – Dec 2021',
-      highlights: [
-        'Researched conversational AI for therapy use cases, designed LLM-driven dialogue systems, and created high-quality therapeutic datasets.',
-        'Built and deployed an LLM-powered smoking-cessation assistant on AWS SageMaker, Elastic Beanstalk, and Amplify for end-to-end experiments and iteration.',
-        'Taught C/C++, Python, and machine learning at the graduate level while mentoring students on applied ML project delivery.',
+      "logo": "assets/logos/companies/wish.svg",
+      "tags": [
+        "Presto query optimization",
+        "Treasure Data to Presto migration",
+        "Policy-rule backend services"
       ],
+      "role": "Software Engineer",
+      "company": "Wish",
+      "period": "Jan 2022 – May 2022",
+      "highlights": [
+        "Migrated production data pipelines from Treasure Data to Presto, reducing query latency and improving reliability for downstream ML and product systems.",
+        "Delivered merchant policy and violations system updates that improved rule-based enforcement in regulated markets."
+      ]
     },
     {
-      type: 'Industry',
-      logo: 'assets/logos/companies/ibm.svg',
-      tags: ['Sentiment analysis NLP pipelines', 'Watson ML model lifecycle', 'Flood-risk prediction modeling'],
-      subTags: ['Feature engineering', 'Enterprise AI deployment', 'Decision-support analytics'],
-      role: 'Software Engineer',
-      company: 'IBM',
-      period: 'Mar 2019 – Jan 2020',
-      highlights: [
-        'Built NLP pipelines with Watson Analytics to extract sentiment trends from enterprise communication data and surface actionable insights.',
-        'Developed an urban flood detection model with Watson ML to support faster, time-sensitive emergency response decisions.',
+      "logo": "assets/logos/companies/utoronto.svg",
+      "tags": [
+        "GPT-2",
+        "T5",
+        "BERT",
+        "AWS"
       ],
+      "role": "Graduate Machine Learning Researcher",
+      "company": "University of Toronto",
+      "period": "Jan 2020 – Dec 2021",
+      "highlights": [
+        "I built and evaluated a conversational assistant for people considering quitting smoking.",
+        "I fine-tuned GPT-2 and T5 to generate responses and trained BERT to classify counseling techniques with 80% accuracy.",
+        "I designed the study, recruited participants, deployed the assistant on AWS and analyzed responses."
+      ]
     },
     {
-      type: 'Industry',
-      logo: 'assets/logos/companies/cisco.svg',
-      tags: ['Backend performance instrumentation', 'Traffic workload simulation', 'Reliability-focused service tooling'],
-      subTags: ['Systems profiling', 'Experiment test harnesses', 'Scalable backend foundations'],
-      role: 'Software Engineer',
-      company: 'Cisco Systems',
-      period: 'May 2018 – Dec 2018',
-      highlights: [
-        'Built backend instrumentation and throughput dashboards that made it easier to diagnose performance bottlenecks in production systems.',
-        'Built workload simulation tooling that generated realistic query traffic patterns and sped up backend feature validation.',
+      "logo": "assets/logos/companies/ibm.svg",
+      "tags": [
+        "Sentiment analysis NLP pipelines",
+        "Watson ML model lifecycle",
+        "Flood-risk prediction modeling"
       ],
+      "role": "Software Engineer",
+      "company": "IBM",
+      "period": "Mar 2019 – Jan 2020",
+      "highlights": [
+        "Built NLP pipelines with Watson Analytics to extract sentiment trends from enterprise communication data and surface actionable insights.",
+        "Developed an urban flood detection model with Watson ML to support faster, time-sensitive emergency response decisions."
+      ]
     },
+    {
+      "logo": "assets/logos/companies/cisco.svg",
+      "tags": [
+        "Backend performance instrumentation",
+        "Traffic workload simulation",
+        "Reliability-focused service tooling"
+      ],
+      "role": "Software Engineer",
+      "company": "Cisco Systems",
+      "period": "May 2018 – Dec 2018",
+      "highlights": [
+        "Built backend instrumentation and throughput dashboards that made it easier to diagnose performance bottlenecks in production systems.",
+        "Built workload simulation tooling that generated realistic query traffic patterns and sped up backend feature validation."
+      ]
+    }
   ],
-  projects: [
+  "projects": [
     {
-      title: 'Cross-Domain Web Information Extraction at Pinterest (2025)',
-      description: 'ACM publication on scalable extraction systems.',
-      link: 'https://dl.acm.org/doi/10.1145/3711896.3737207',
-      linkLabel: 'Read publication',
+      "title": "Cross-Domain Web Information Extraction at Pinterest (2025)",
+      "description": "ACM SIGKDD · I trained extraction models and developed labeled datasets and evaluations for product pages across websites.",
+      "link": "https://dl.acm.org/doi/10.1145/3711896.3737207",
+      "linkLabel": "Read publication"
     },
     {
-      title: 'Working with Llama 3 (2024)',
-      description: 'Course on running local LLMs, fine-tuning, RAG systems, and deployment patterns.',
-      link: 'https://github.com/imtihan',
-      linkLabel: 'See GitHub profile',
+      "title": "Working with Llama 3 (2024)",
+      "description": "DataCamp · I teach how to run Llama 3 locally, fine-tune it and connect it to retrieved documents.",
+      "link": "https://www.datacamp.com/courses/working-with-llama-3",
+      "linkLabel": "View course"
     },
     {
-      title: 'Chatbot for Smoking Cessation (2020–2022)',
-      description: 'LLM-powered therapeutic conversation system for smoking cessation support.',
-      link: 'https://doi.org/10.2196/49132',
-      linkLabel: 'View DOI',
-    },
+      "title": "Motivational interviewing for smoking cessation (2023)",
+      "description": "JMIR Mental Health · We studied how a chatbot could reflect a person’s own words back to them as they considered quitting.",
+      "link": "https://doi.org/10.2196/49132",
+      "linkLabel": "Read study"
+    }
   ],
-  skillsSummary: [
+  "techStack": [
     {
-      title: 'End-to-End ML Ownership',
-      description:
-        'From data pipelines and candidate generation to model training, evaluation, and deployment, with repeated delivery in high-scale consumer environments.',
+      "name": "Python",
+      "icon": "assets/logos/tech/python.svg"
     },
     {
-      title: 'LLM Engineering',
-      description:
-        'Hands-on with fine-tuning, adaptation (LoRA/QLoRA), quantization, distillation, and serving stacks for production-oriented LLM applications.',
+      "name": "Java",
+      "icon": "assets/logos/tech/java.svg"
     },
     {
-      title: 'Platform & Infrastructure Depth',
-      description:
-        'Strong systems experience with distributed compute, orchestration, and streaming/data tooling that supports robust ML operations.',
+      "name": "C++",
+      "icon": "assets/logos/tech/cplusplus.svg"
     },
+    {
+      "name": "SQL",
+      "icon": "assets/logos/tech/sql.svg"
+    },
+    {
+      "name": "PyTorch",
+      "icon": "assets/logos/tech/pytorch.svg"
+    },
+    {
+      "name": "TensorFlow",
+      "icon": "assets/logos/tech/tensorflow.svg"
+    },
+    {
+      "name": "JAX",
+      "icon": "assets/logos/tech/jax.svg"
+    },
+    {
+      "name": "scikit-learn",
+      "icon": "assets/logos/tech/scikitlearn.svg"
+    },
+    {
+      "name": "Transformers",
+      "icon": "assets/logos/tech/transformers.svg"
+    },
+    {
+      "name": "XGBoost",
+      "icon": "assets/logos/tech/xgboost.png"
+    },
+    {
+      "name": "Ray",
+      "icon": "assets/logos/tech/ray.svg"
+    },
+    {
+      "name": "Kubernetes",
+      "icon": "assets/logos/tech/kubernetes.svg"
+    },
+    {
+      "name": "Spark",
+      "icon": "assets/logos/tech/spark.svg"
+    },
+    {
+      "name": "Airflow",
+      "icon": "assets/logos/tech/airflow.svg"
+    },
+    {
+      "name": "LangChain",
+      "icon": "assets/logos/tech/langchain.svg"
+    },
+    {
+      "name": "Kafka",
+      "icon": "assets/logos/tech/kafka.svg"
+    }
   ],
-  techStack: [
-    { name: 'Python', icon: 'assets/logos/tech/python.svg' },
-    { name: 'Java', icon: 'assets/logos/tech/java.svg' },
-    { name: 'C++', icon: 'assets/logos/tech/cplusplus.svg' },
-    { name: 'SQL', icon: 'assets/logos/tech/sql.svg' },
-    { name: 'PyTorch', icon: 'assets/logos/tech/pytorch.svg' },
-    { name: 'TensorFlow', icon: 'assets/logos/tech/tensorflow.svg' },
-    { name: 'JAX', icon: 'assets/logos/tech/jax.svg' },
-    { name: 'scikit-learn', icon: 'assets/logos/tech/scikitlearn.svg' },
-    { name: 'Transformers', icon: 'assets/logos/tech/transformers.svg' },
-    { name: 'XGBoost', icon: 'assets/logos/tech/xgboost.png' },
-    { name: 'Ray', icon: 'assets/logos/tech/ray.svg' },
-    { name: 'Kubernetes', icon: 'assets/logos/tech/kubernetes.svg' },
-    { name: 'Spark', icon: 'assets/logos/tech/spark.svg' },
-    { name: 'Airflow', icon: 'assets/logos/tech/airflow.svg' },
-    { name: 'LangChain', icon: 'assets/logos/tech/langchain.svg' },
-    { name: 'Kafka', icon: 'assets/logos/tech/kafka.svg' },
-  ],
-  education: [
+  "education": [
     {
-      title: 'University of Toronto',
-      description: 'Master of Applied Sciences (M.A.Sc), Electrical & Computer Engineering',
+      "title": "University of Toronto",
+      "description": "Master of Applied Sciences (M.A.Sc), Electrical & Computer Engineering"
     },
     {
-      title: 'University of Alberta',
-      description: 'Bachelor of Science (B.Sc), Specialization in Computer Science and Mathematics',
-    },
-  ],
+      "title": "University of Alberta",
+      "description": "Bachelor of Science (B.Sc), Specialization in Computer Science and Mathematics"
+    }
+  ]
 };
 
-
 const el = {
-  name: document.getElementById('name'),
   headline: document.getElementById('headline'),
   summary: document.getElementById('summary'),
-  linkedinLink: document.getElementById('linkedinLink'),
-  githubLink: document.getElementById('githubLink'),
-  profileImage: document.getElementById('profileImage'),
   focusGrid: document.getElementById('focusGrid'),
   timeline: document.getElementById('timeline'),
   projects: document.getElementById('projects'),
-  skillsSummary: document.getElementById('skillsSummary'),
   techIcons: document.getElementById('techIcons'),
   education: document.getElementById('education'),
   themeToggle: document.getElementById('themeToggle'),
 };
 
 function renderTopSection() {
-  el.name.textContent = profileData.name;
   el.headline.textContent = profileData.headline;
   el.summary.textContent = profileData.summary;
-  el.linkedinLink.href = profileData.linkedin;
-  el.githubLink.href = profileData.github;
-  el.profileImage.src = profileData.profileImage;
 }
 
 function renderTimeline() {
@@ -223,23 +262,18 @@ function renderTimeline() {
       const tags = (item.tags || [])
         .map((tag) => `<span class="role-tag role-tag-primary">${tag}</span>`)
         .join('');
-      const subTags = (item.subTags || [])
-        .map((tag) => `<span class="role-tag role-tag-sub">${tag}</span>`)
-        .join('');
-
+      const [lead, ...details] = item.highlights;
       return `
-        <article class="timeline-item interactive-box">
-          <div class="experience-top-row">
-            <h4>${item.role}</h4>
-            ${item.logo ? `<img class="company-logo" src="${item.logo}" alt="${item.company} logo" loading="lazy" />` : ''}
-          </div>
+        <details class="timeline-item interactive-box" ${item.company === 'Netflix' ? 'open' : ''}>
+          <summary>
+            ${item.logo ? `<img class="company-logo" src="${item.logo}" alt="" loading="lazy">` : ''}
+            <strong>${item.company}</strong> · ${item.role}
+            <small>${item.period}</small>
+            <span class="lead">${lead}</span>
+          </summary>
+          <ul>${details.map(line => `<li>${line}</li>`).join('')}</ul>
           <div class="role-tags">${tags}</div>
-          <div class="experience-header-row">
-            <p class="meta"><strong>${item.company}</strong> · ${item.period}</p>
-          </div>
-          <div class="role-tags role-subtags">${subTags}</div>
-          <ul>${item.highlights.map((highlight) => `<li>${highlight}</li>`).join('')}</ul>
-        </article>
+        </details>
       `;
     })
     .join('');
@@ -269,29 +303,6 @@ function renderTechIcons() {
     .join('');
 }
 
-function initScrollReveal() {
-  const revealElements = document.querySelectorAll('.section, .hero-content, .footer');
-  revealElements.forEach((section) => section.classList.add('reveal'));
-
-  if (!('IntersectionObserver' in window)) {
-    revealElements.forEach((section) => section.classList.add('is-visible'));
-    return;
-  }
-
-  const observer = new IntersectionObserver(
-    (entries) => {
-      entries.forEach((entry) => {
-        entry.target.classList.toggle('is-visible', entry.isIntersecting);
-      });
-    },
-    {
-      threshold: 0.16,
-      rootMargin: '-4% 0px -4% 0px',
-    }
-  );
-
-  revealElements.forEach((section) => observer.observe(section));
-}
 
 function updateThemeButtonText() {
   el.themeToggle.textContent = document.body.classList.contains('dark') ? '☀️ Light' : '🌙 Dark';
@@ -318,8 +329,7 @@ renderTopSection();
 renderCards(el.focusGrid, profileData.focusAreas);
 renderTimeline();
 renderCards(el.projects, profileData.projects);
-renderCards(el.skillsSummary, profileData.skillsSummary);
 renderTechIcons();
 renderCards(el.education, profileData.education);
 initTheme();
-initScrollReveal();
+
