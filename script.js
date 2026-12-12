@@ -156,8 +156,7 @@ const profileData = {
         "Programming education"
       ],
       "highlights": [
-        "Designed programming assignments for more than 100 students.",
-        "Automated grading cut grading time in half."
+        "Designed programming assignments for more than 100 students."
       ],
       "focus": "Programming education"
     }
@@ -288,7 +287,7 @@ function renderTimeline() {
             <small>${item.period}</small>
           </summary>
           <div class="role-body"><p class="lead">${lead}</p>
-          <ul>${details.map(line => `<li>${line}</li>`).join('')}</ul>
+          ${details.length ? `<ul>${details.map(line => `<li>${line}</li>`).join('')}</ul>` : ''}
           <div class="role-tags">${tags}</div></div>
         </details>
       `;
