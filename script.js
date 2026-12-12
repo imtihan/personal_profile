@@ -24,9 +24,10 @@ const profileData = {
       "role": "ML Research Engineer",
       "period": "Jun 2026 – Present",
       "tags": [
-        "Model evaluation",
-        "Training data ablations",
-        "Approximate nearest neighbors"
+        "Foundation model evaluation",
+        "Offline–online correlation",
+        "Constrained optimization",
+        "Automated experimentation"
       ],
       "highlights": [
         "Lead retrieval evaluation across research and engineering teams, setting the technical roadmap and defining benchmark datasets, model selection criteria and production readiness standards.",
@@ -38,9 +39,10 @@ const profileData = {
     },
     {
       "tags": [
+        "LLM post-training",
         "Knowledge distillation",
-        "QLoRA",
-        "Ray"
+        "Distributed inference",
+        "LLM-as-a-judge"
       ],
       "role": "Senior Machine Learning Engineer",
       "company": "Pinterest",
@@ -57,8 +59,9 @@ const profileData = {
     {
       "tags": [
         "Supervised fine-tuning",
-        "LoRA",
-        "vLLM"
+        "Parameter-efficient fine-tuning",
+        "RAG evaluation",
+        "Inter-rater reliability"
       ],
       "role": "Senior Machine Learning Engineer",
       "company": "Mozilla.ai",
@@ -74,8 +77,9 @@ const profileData = {
     {
       "tags": [
         "Multi-task learning",
-        "Feature engineering",
-        "A/B testing"
+        "Graph-based candidate generation",
+        "Bias mitigation",
+        "Online experimentation"
       ],
       "role": "Machine Learning Engineer",
       "company": "Meta",
