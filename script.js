@@ -15,7 +15,7 @@ const profileData = {
     {
       "company": "Meta",
       "title": "+2.5%",
-      "description": "engagement in an online A/B test of graph-based recommendations"
+      "description": "engagement in an online A/B test after introducing new candidate sources and updating the ranking model."
     }
   ],
   "experience": [
@@ -81,7 +81,7 @@ const profileData = {
       "highlights": [
         "I trained multi-task neural networks to predict several engagement outcomes from billions of user interactions.",
         "I investigated label quality, normalized features and adjusted affinity signals to reduce popularity bias.",
-        "I compared user–user and user–topic–user graphs for creator recommendations. The graph-based approach contributed to a 2.5% engagement lift in an online A/B test."
+        "I introduced new sources of creator candidates using direct connections between users and shared interests in topics. Combined with updates to the multi-task ranking model, these changes lifted engagement by 2.5% in an online A/B test."
       ],
       "focus": "Graph-based prediction and online experiments"
     },
