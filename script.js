@@ -278,7 +278,6 @@ function renderTimeline() {
       const tags = (item.tags || [])
         .map((tag) => `<span class="role-tag role-tag-primary">${tag}</span>`)
         .join('');
-      const [lead, ...details] = item.highlights;
       return `
         <details class="timeline-item interactive-box" ${item.company === 'Netflix' ? 'open' : ''}>
           <summary>
@@ -286,8 +285,8 @@ function renderTimeline() {
             <span class="position"><strong>${item.company}</strong><span>${item.role}</span><span class="focus">${item.focus}</span></span>
             <small>${item.period}</small>
           </summary>
-          <div class="role-body"><p class="lead">${lead}</p>
-          ${details.length ? `<ul>${details.map(line => `<li>${line}</li>`).join('')}</ul>` : ''}
+          <div class="role-body">
+          <ul>${item.highlights.map(line => `<li>${line}</li>`).join('')}</ul>
           <div class="role-tags">${tags}</div></div>
         </details>
       `;
