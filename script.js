@@ -1,6 +1,6 @@
 const profileData = {
   "headline": "ML Research Engineer at Netflix",
-  "summary": "I lead retrieval evaluation for foundation models at Netflix. I set benchmarks and release criteria across research and engineering teams, and build distributed systems to test which models improve recommendations.",
+  "summary": "I lead retrieval evaluation for foundational ML models at Netflix. I set benchmarks and release criteria across research and engineering teams, and build distributed systems to test which models improve recommendations.",
   "focusAreas": [
     {
       "company": "Netflix",
